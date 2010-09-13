@@ -1,6 +1,4 @@
-#summary Getting started using scolorizer
-
-= How to use it? =
+h3. How to use it?
 
 Integrating "scolorizer" into an existing scons script is very simple as shown in the following code snippet:
 
@@ -22,7 +20,7 @@ env.Program('test', "test.cpp", LIBS=['test_a','test_so'], LIBPATH='.')
 </code>
 </pre>
 
-= How to colorize my custom builder? =
+h3. How to colorize my custom builder?
 
 This is now fairly simple as shown in the following code snippet:
 
