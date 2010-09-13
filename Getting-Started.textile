@@ -4,7 +4,8 @@
 
 Integrating "scolorizer" into an existing scons script is very simple as shown in the following code snippet:
 
-{{{
+<pre>
+<code>
 # Scons Output Colorizer Tester
 
 from colorizer import colorizer
@@ -18,7 +19,8 @@ col.colorize(env)
 env.StaticLibrary('test_a','test_a.cpp')
 env.SharedLibrary('test_so','test_so.cpp')
 env.Program('test', "test.cpp", LIBS=['test_a','test_so'], LIBPATH='.')
-}}}
+</code>
+</pre>
 
 = How to colorize my custom builder? =
 
