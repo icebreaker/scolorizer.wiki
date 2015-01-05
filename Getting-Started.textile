@@ -2,8 +2,7 @@ h3. How to use it?
 
 Integrating "scolorizer" into an existing scons script is very simple as shown in the following code snippet:
 
-<pre>
-<code>
+```python
 # Scons Output Colorizer Tester
 
 from colorizer import colorizer
@@ -17,15 +16,13 @@ col.colorize(env)
 env.StaticLibrary('test_a','test_a.cpp')
 env.SharedLibrary('test_so','test_so.cpp')
 env.Program('test', "test.cpp", LIBS=['test_a','test_so'], LIBPATH='.')
-</code>
-</pre>
+```
 
 h3. How to colorize my custom builder?
 
 This is now fairly simple as shown in the following code snippet:
 
-<pre>
-<code>
+```python
 ...
 col = colorizer()
 col.colorize(env)
@@ -33,28 +30,22 @@ col.colorizeBuilder(env,'GCH','Building pre-compiled header')
 
 env.GCH(sources, target)
 ...
-</code>
-</pre>
+```
 
 The *colorizeBuilder* method also takes two optional arguments to show the _"target"_ or the _"source"_ file, and change the color of the prefix text as shown in the following code snippets:
 
 The _"target"_ is *True* by default, by setting it to *False* the _"source"_ filename will be shown instead.
-<pre>
-<code>
+```python
 ...
 col.colorizeBuilder(env,'GCH','Building pre-compiled header',False)
 ...
-</code>
-</pre>
-
+```
 The color of the prefix text _'Building pre-compiled header'_ in this case is set to *Red* by default.
-<pre>
-<code>
+```python
 ...
 col.colorizeBuilder(env,'GCH','Building pre-compiled header',True,col.cBlue)
 ...
-</code>
-</pre>
+```
 
 The following *colors* are defined in the colorizer:
   * Purple
